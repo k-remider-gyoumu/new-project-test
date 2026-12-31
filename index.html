@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>あなたの名前 | ポートフォリオ</title>
+  <meta name="description" content="あなたの名前のポートフォリオサイトです。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+
+  <header class="site-header">
+    <a class="site-name" href="./">あなたの名前</a>
+    <nav aria-label="メインメニュー">
+      <a href="#works">制作物</a>
+      <a href="#about">自己紹介</a>
+      <a href="#contact">連絡先</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="intro">
+      <h1>ここに、何をする人かを<wbr>一文で書きます。</h1>
+      <p>得意なことや、いま取り組んでいることを 2〜3 文で紹介してください。</p>
+    </section>
+
+    <section id="works" aria-labelledby="works-title">
+      <h2 id="works-title">制作物</h2>
+      <div id="filters" class="filters" role="group" aria-label="タグで絞り込む"></div>
+      <p id="count" class="count" role="status"></p>
+      <ul id="work-list" class="work-list"></ul>
+      <noscript><p>制作物の一覧を表示するには JavaScript を有効にしてください。</p></noscript>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">自己紹介</h2>
+      <p>経歴、興味のある分野、仕事で大切にしていることなどを書いてください。</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">連絡先</h2>
+      <p>公開してよい連絡先や SNS へのリンクを載せてください。</p>
+    </section>
+  </main>
+</body>
+</html>
