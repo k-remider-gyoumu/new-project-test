@@ -2,27 +2,21 @@
 // url は省略できます（省略するとリンクなしで表示されます）。
 export const works = [
   {
-    title: "Git クイズ",
+    title: "サンプル作品 A",
     year: 2026,
-    description:
-      "Git の用語やコマンド、困ったときの対処を学べるクイズです。学習の記録はブラウザに保存されます。問題データの誤りは GitHub Actions で自動チェックしています。",
-    tags: ["Web サイト", "GitHub Actions"],
-    url: "https://github.com/k-remider-gyoumu/my-first-site/blob/main/quiz.html",
+    description: "何を、誰のために作ったかを書きます。",
+    tags: ["Web サイト", "デザイン"],
   },
   {
-    title: "AWS 構成の自動デプロイ",
+    title: "サンプル作品 B",
     year: 2026,
-    description:
-      "S3 の設定を CloudFormation で管理し、変更内容の確認から承認後の反映までを自動化しました。実際の設定とのずれも毎朝確認します。",
-    tags: ["AWS", "GitHub Actions"],
-    url: "https://github.com/k-remider-gyoumu/aws-practice",
+    description: "工夫した点や、担当した範囲を書きます。",
+    tags: ["アプリ"],
   },
   {
-    title: "はじめての自己紹介サイト",
-    year: 2026,
-    description:
-      "HTML と CSS で作った、最初のサイトです。平日の朝にページの応答を確かめる死活監視も付けました。",
-    tags: ["Web サイト", "GitHub Actions"],
-    url: "https://github.com/k-remider-gyoumu/my-first-site",
+    title: "サンプル作品 C",
+    year: 2025,
+    description: "作った結果、何が変わったかを書きます。",
+    tags: ["Web サイト"],
   },
 ];
