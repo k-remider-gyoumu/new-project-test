@@ -1,5 +1,6 @@
 import { works } from "./works.js";
 import { filterWorks, listTags, tagFromSearch } from "./filter.js";
+import { startCurtain } from "./curtain.js";
 
 const filters = document.querySelector("#filters");
 const count = document.querySelector("#count");
@@ -45,7 +46,9 @@ function select(tag) {
   if (tag === null) url.searchParams.delete("tag");
   else url.searchParams.set("tag", tag);
   history.replaceState(null, "", url);
-  render(tag);
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (document.startViewTransition && !still) document.startViewTransition(() => render(tag));
+  else render(tag);
 }
 
 function createFilter(label, tag) {
@@ -61,3 +64,4 @@ filters.append(
   ...tags.map((tag) => createFilter(tag, tag)),
 );
 render(tagFromSearch(location.search, tags));
+startCurtain(document.querySelector("#hero"));

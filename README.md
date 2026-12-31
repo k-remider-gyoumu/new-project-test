@@ -25,3 +25,6 @@ npm test
 - 名前、紹介文、連絡先: `index.html`
 - 制作物: `js/works.js`
 - 色とレイアウト: `css/style.css`
+- 最初の画面の幕: `js/curtain.js`
+
+書体は Google Fonts から読み込みます。読み込めない場合は端末の書体で表示されます。
