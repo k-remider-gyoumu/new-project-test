@@ -1,6 +1,7 @@
 import { works } from "./works.js";
 import { filterWorks, listTags, tagFromSearch } from "./filter.js";
 import { startCurtain } from "./curtain.js";
+import { startScreens } from "./screen.js";
 
 const filters = document.querySelector("#filters");
 const count = document.querySelector("#count");
@@ -64,4 +65,5 @@ filters.append(
   ...tags.map((tag) => createFilter(tag, tag)),
 );
 render(tagFromSearch(location.search, tags));
+startScreens(document.querySelectorAll(".screen"));
 startCurtain(document.querySelector("#hero"));

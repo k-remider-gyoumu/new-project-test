@@ -26,5 +26,6 @@ npm test
 - 制作物: `js/works.js`
 - 色とレイアウト: `css/style.css`
 - 最初の画面の幕: `js/curtain.js`
+- 金屏風の背景: `js/screen.js`
 
 書体は Google Fonts から読み込みます。読み込めない場合は端末の書体で表示されます。
